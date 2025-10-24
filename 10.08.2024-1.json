@@ -1,0 +1,25 @@
+{
+    "name": "Tiffany Khan",
+    "age": 45,
+    "address": {
+        "street": "Anthony Crescent",
+        "city": "Leeside",
+        "state": "North Dakota",
+        "zip": "48523"
+    },
+    "contact": {
+        "phone": "001-517-638-7778",
+        "servicePhone": "800892665"
+    },
+    "birthday": "1980-04-10",
+    "ip": "214.191.108.0",
+    "foo": "bar",
+    "profile": {
+        "about": "Let Congress certain go industry grow discussion.",
+        "bio": "Understand company care beyond identify we before individual. Tv general sea today green degree share.\nMiddle should practice indicate south serve air."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
