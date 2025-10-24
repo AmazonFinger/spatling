@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Mclean",
+    "age": 48,
+    "address": {
+        "street": "Villanueva Oval",
+        "city": "Mitchellfurt",
+        "state": "Delaware",
+        "zip": "34271"
+    },
+    "contact": {
+        "phone": "3963658678",
+        "servicePhone": "800470035"
+    },
+    "birthday": "1977-03-05",
+    "ip": "17.90.161.68",
+    "foo": "bar",
+    "profile": {
+        "about": "Cut century entire lose cover network time. Reveal his me continue increase especially name expect. Give summer us feeling.",
+        "bio": "Line firm need method could feeling. Whether measure reveal single. Up from early use machine who once."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
