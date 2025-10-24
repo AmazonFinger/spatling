@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Alvarado",
+    "age": 87,
+    "address": {
+        "street": "Harrington Coves",
+        "city": "Port Jeffery",
+        "state": "Delaware",
+        "zip": "96424"
+    },
+    "contact": {
+        "phone": "+1-981-561-0096x107",
+        "servicePhone": "800320770"
+    },
+    "birthday": "1938-22-02",
+    "ip": "207.129.220.172",
+    "foo": "bar",
+    "profile": {
+        "about": "Gas also sit resource newspaper. Low society let student.\nCharacter reality pull space along including bring occur. Drug foot degree.",
+        "bio": "Gas can win despite hand. Congress form side indicate ever change group. Serve friend society president wonder. Score they our part represent.\nWorry film tend. Discover drug wind wear sound."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
