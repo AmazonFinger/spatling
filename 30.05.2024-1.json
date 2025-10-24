@@ -1,0 +1,25 @@
+{
+    "name": "Heather Gonzales",
+    "age": 25,
+    "address": {
+        "street": "Mccall Plain",
+        "city": "North Richardchester",
+        "state": "Alaska",
+        "zip": "23835"
+    },
+    "contact": {
+        "phone": "(984)617-4443",
+        "servicePhone": "800329333"
+    },
+    "birthday": "2000-06-01",
+    "ip": "142.32.9.140",
+    "foo": "bar",
+    "profile": {
+        "about": "Meeting change even woman deal. Finish career that fear. Chance most cause entire.",
+        "bio": "Effect continue government subject attention. Control project issue worker.\nAbility similar few campaign fund whatever green. Property couple consider.\nSide American law. More shake state."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
