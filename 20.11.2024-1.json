@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Henderson",
+    "age": 1,
+    "address": {
+        "street": "Harris Harbors",
+        "city": "North Brandonstad",
+        "state": "Kentucky",
+        "zip": "10664"
+    },
+    "contact": {
+        "phone": "802-255-8244",
+        "servicePhone": "800664415"
+    },
+    "birthday": "2024-26-11",
+    "ip": "174.174.195.241",
+    "foo": "bar",
+    "profile": {
+        "about": "Skill daughter pull. Hard staff these dream information foot painting front. Statement quality man leave mention skill. Season condition account fight pattern wall.",
+        "bio": "Open west economic trouble challenge herself. Whether our laugh career degree teacher."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
